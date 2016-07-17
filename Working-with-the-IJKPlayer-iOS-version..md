@@ -15,6 +15,7 @@ $ ./compile-ffmpeg.sh all
 * open the demo
 ```
 // under the ijkplayer-ios folder
+
 $ git checkout MDExtDemo
 $ cd ios/IJKMediaDemo/
 $ pod update
