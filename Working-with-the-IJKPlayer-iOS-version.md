@@ -22,3 +22,38 @@ $ pod update
 
 // open the demo with IJKMediaDemo.xcworkspace
 ```
+
+* code in the demo
+```objc
+
+....
+#import "MDVRLibrary.h"
+
+@interface IJKVideoViewController()
+@property (nonatomic,strong) MDVRLibrary* vrLibrary;
+@end
+
+- (void)viewDidLoad{
+    [super viewDidLoad];
+    ...
+
+    
+    [self createVRLibrary];
+}
+
+- (void) createVRLibrary{
+    /////////////////////////////////////////////////////// MDVRLibrary
+    MDVRConfiguration* config = [MDVRLibrary createConfig];
+    
+    [config asVideoWithYUV420PProvider:[MDIJKAdapter wrap:self.player.view]]; // working with ijk
+    [config setContainer:self view:self.view];
+    
+    // optional
+    [config displayMode:MDModeDisplayNormal];
+    [config interactiveMode:MDModeInteractiveTouch];
+    [config pinchEnabled:true];
+    
+    self.vrLibrary = [config build];
+    /////////////////////////////////////////////////////// MDVRLibrary
+}
+```
