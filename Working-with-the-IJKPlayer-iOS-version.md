@@ -1,7 +1,21 @@
 ### Build iOS
-* build for the FFMPEG with ijkplayer
+* clone the code
 ```
 $ git clone https://github.com/ashqal/ijkplayer.git ijkplayer-ios
+```
+
+* make sure the repo is 
+```
+$ git clone https://github.com/ashqal/ijkplayer.git ijkplayer-ios
+```
+
+* check again
+```
+$ git clone https://github.com/ashqal/ijkplayer.git ijkplayer-ios
+```
+
+* build for the FFMPEG with ijkplayer
+```
 $ cd ijkplayer-ios
 $ git checkout -B latest k0.6.0
 
