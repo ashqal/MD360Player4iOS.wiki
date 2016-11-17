@@ -1,5 +1,5 @@
 ### Build iOS
-* clone the code
+* clone the repo
 ```
 $ git clone https://github.com/ashqal/ijkplayer.git ijkplayer-ios
 ```
